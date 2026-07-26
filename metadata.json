@@ -1,0 +1,6 @@
+{
+  "name": "Simulator Mikroprosesor 8085",
+  "description": "Simulator Mikroprosesor 8085 interaktif real-time dengan debugger, visualisasi register dan memori, analisis performa, dan ekspor laporan kinerja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
